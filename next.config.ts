@@ -1,9 +1,6 @@
 import type { NextConfig } from "next";
 
-const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
-};
+// default config so export const dynamic works
+const nextConfig: NextConfig = {};
 
 export default nextConfig;
